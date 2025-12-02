@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BreathBelly</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app">
+        <header>
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19c0-3.037-2-5.5-5.5-5.5S6.5 15.963 6.5 19"/><path d="M19 12v7h2V8.04c0-2.3-1.6-4.24-3.86-4.88l-.5-.14a.5.5 0 0 0-.6.5v2.85c0 3.12 2.33 5.76 5.46 5.96z"/><path d="M5 12V8.04c0-2.3 1.6-4.24 3.86-4.88l.5-.14a.5.5 0 0 1 .6.5v2.85c0 3.12-2.33 5.76-5.46 5.96z"/></svg>
+                <span>BreathBelly</span></span>
+            </div>
+        </header>
+
+        <main id="dashboard-view">
+            <div class="hero">
+                <h1>Measured Breathing.<br><span class="sub-hero">Measurable Relief.</span></h1>
+                <p>Evidence-based techniques designed to reduce stress and anxiety in minutes.</p>
+            </div>
+            <div id="techniques-grid" class="grid"></div>
+        </main>
+
+        <main id="session-view" class="hidden">
+            <button id="exit-btn" class="icon-btn">✕</button>
+            
+            <div class="breathing-container">
+                <div class="circle-track"></div>
+                <div id="breathing-circle" class="circle-main">
+                    <div id="phase-text" class="phase-text">Ready</div>
+                </div>
+            </div>
+
+            <div class="session-info">
+                <h2 id="session-title">Technique Name</h2>
+                <p>Follow the rhythm of the circle</p>
+            </div>
+        </main>
+
+        <footer id="stats-footer">
+            <div class="stat-item">
+                <span class="stat-icon">♥</span>
+                <span id="stat-breaths" class="stat-value">0</span>
+                <span class="stat-label">Total Breaths</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">⏱</span>
+                <span id="stat-minutes" class="stat-value">0.0</span>
+                <span class="stat-label">Minutes</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
